@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KITBULL — Pixar SparkShorts | Фан-сайт</title>
+  <meta name="description" content="Фан-сайт трогательной короткометражки Kitbull (2019) от Pixar: история дружбы котёнка и питбуля, галерея, видео, факты.">
+  <!-- 🎨 Красивые шрифты с кириллицей -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;800&family=Comfortaa:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐾</text></svg>">
+</head>
+<body>
+
+  <!-- ═══════════ ШАПКА ═══════════ -->
+  <header class="nav" id="nav">
+    <a href="#hero" class="logo" id="logo">🐾 KIT<span>BULL</span></a>
+    <nav class="menu" id="menu">
+      <a href="#about">История</a>
+      <a href="#characters">Герои</a>
+      <a href="#video">Видео</a>
+      <a href="#gallery">Галерея</a>
+      <a href="#facts">Факты</a>
+      <a href="#reviews">Отзывы</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Меню"><span></span><span></span><span></span></button>
+  </header>
+
+  <!-- ═══════════ ГЛАВНЫЙ ЭКРАН ═══════════ -->
+  <section class="hero" id="hero">
+    <canvas id="pawCanvas"></canvas>
+    <div class="hero-content reveal">
+      <span class="badge">✨ Pixar SparkShorts • 2019 • 2D-анимация</span>
+      <h1>KIT<span class="accent">BULL</span></h1>
+      <p class="tagline">Невероятная история дружбы независимого уличного котёнка<br>и доброго pitbull, пережившего жестокость людей 🐈🐕</p>
+      <div class="hero-btns">
+        <a href="#video" class="btn btn-primary">▶ Смотреть видео</a>
+        <a href="#about" class="btn btn-ghost">Узнать историю</a>
+      </div>
+    </div>
+    <div class="poster-wrap reveal">
+      <div class="poster-card">
+        <!-- Реальный постер фильма (en.wikipedia.org) -->
+        <img src="https://en.wikipedia.org/wiki/Special:FilePath/Kitbull.jpg?width=500" alt="Постер Kitbull" loading="eager">
+        <span class="poster-tag">Официальный постер</span>
+      </div>
+      <div class="orbit o1">🐾</div>
+      <div class="orbit o2">🩷</div>
+      <div class="orbit o3">💛</div>
+    </div>
+    <div class="scroll-cue"><span>Листай вниз</span><i>⌄</i></div>
+  </section>
+
+  <!-- ═══════════ БЕГУЩАЯ СТРОКА ═══════════ -->
+  <div class="marquee"><div class="marquee-track">
+    <span>🐾 100+ МИЛЛИОНОВ ПРОСМОТРОВ &nbsp;★&nbsp; НОМИНАЦИЯ НА «ОСКАР» &nbsp;★&nbsp; РУЧНАЯ 2D-АНМАЦИЯ &nbsp;★&nbsp; САН-ФРАНЦИСКО &nbsp;★&nbsp; ДРУЖБА БЕЗ ГРАНИЦ &nbsp;★&nbsp;</span>
+    <span>🐾 100+ МИЛЛИОНОВ ПРОСМОТРОВ &nbsp;★&nbsp; НОМИНАЦИЯ НА «ОСКАР» &nbsp;★&nbsp; РУЧНАЯ 2D-АНМАЦИЯ &nbsp;★&nbsp; САН-ФРАНЦИСКО &nbsp;★&nbsp; ДРУЖБА БЕЗ ГРАНИЦ &nbsp;★&nbsp;</span>
+  </div></div>
+
+  <!-- ═══════════ О FILM ═══════════ -->
+  <section class="section" id="about">
+    <h2 class="section-title reveal">💜 История, которая трогает сердце</h2>
+    <p class="section-sub reveal">Короткометражка режиссёра <b>Розаны Салливан</b> — третий проект программы Pixar <i>SparkShorts</i>.
+    Полностью рисованная от руки и раскрашенная — первая такая работа студии, известной 3D-графикой.</p>
+
+    <div class="about-grid">
+      <div class="glass reveal about-text">
+        <p>Действие происходит в районе Миссион в <b>Сан-Франциско</b>. Маленький чёрный котёнок живёт среди мусорных баков и боится всего мира — пока по соседству не появляется pitbull на цепи. Вместе, играя с простой крышечкой от бутылки, они учатся доверять…</p>
+        <blockquote>«Уязвимость и доверие — основа самой глубокой дружбы»<cite>— Кэтрин Хендриксон, продюсер</cite></blockquote>
+      </div>
+
+      <ol class="timeline reveal">
+        <li><b>01 · Встреча</b><span>Котёнок прячется за мусорными баками и пугается незнакомой собаки на цепи.</span></li>
+        <li><b>02 · Крышечка</b><span>Простая жестяная крышка от бутылки становится первым вместе сыгранной игрой и начало дружбы.</span></li>
+        <li><b>03 · Испытание</b><span>После жестоких боёв pitbull ранен — и всё равно спешит на помощь котёнку в грозу.</span></li>
+        <li><b>04 · Новый дом</b><span>Друзья бегут из дворас хозяев и находят семью. На холме Берналь — панорама СF и счастье. 🌅</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ═══════════ ГЕРОИ ═══════════ -->
+  <section class="section alt" id="characters">
+    <h2 class="section-title reveal">🐾 Главные герои</h2>
+    <p class="section-sub reveal">Прототипы в реальных фото с Wikimedia Commons</p>
+
+    <div class="chars">
+      <article class="char-card glass reveal">
+        <div class="char-img"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Persian_Cat_%28kitten%29.jpg?width=800" alt="Котёнок" loading="lazy"></div>
+        <h3>Kit · Котёнок</h3>
+        <p>Маленький, дерзкий и недоверчивый. За «колючестью» прячется огромная потребность в любви.</p>
+        <div class="stat"><span>Храбрость</span><div class="bar"><i data-level="78"></i></div></div>
+        <div class="stat"><span>Любопытство</span><div class="bar"><i data-level="95"></i></div></div>
+        <div class="stat"><span>Доверие к людям</span><div class="bar"><i data-level="25"></i></div></div>
+      </article>
+
+      <article class="char-card glass reveal">
+        <div class="char-img"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/005_American_Pit_Bull_Terrier.jpg?width=800" alt="Питбуль" loading="lazy"></div>
+        <h3>Pit · Питбуль</h3>
+        <p>Огромный, сильный — и бесконечно добрый. Вопреки страшилкам о породе, он мечтает лишь о друге.</p>
+        <div class="stat"><span>Доброта</span><div class="bar"><i data-level="99"></i></div></div>
+        <div class="stat"><span>Преданность</span><div class="bar"><i data-level="92"></i></div></div>
+        <div class="stat"><span>Агрессия</span><div class="bar"><i data-level="5"></i></div></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ═══════════ ВИДЕО (НЕ из YouTube) ═══════════ -->
+  <section class="section" id="video">
+    <h2 class="section-title reveal">🎬 Видеоблок</h2>
+    <p class="section-sub reveal">Реальное видео котят, хостится напрямую с Wikimedia Commons (.webm) + резервный .mp4</p>
+
+    <div class="video-frame glass reveal">
+      <video id="mainVideo" controls playsinline preload="metadata"
+             data-fallback="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4">
+        <source src="https://commons.wikimedia.org/wiki/Special:FilePath/Kitten_playing_-_Tokyo_-_Jan_7_2020.webm" type="video/webm">
+        <source src="https://commons.wikimedia.org/wiki/Special:FilePath/Mothercatandkitten-malawi-2018.webm" type="video/webm">
+        Ваш браузер не поддерживает HTML5-видео.
+      </video>
+      <div class="vid-overlay" id="vidOverlay"><button aria-label="Играть">▶</button></div>
+    </div>
+    <p class="video-note">📌 Видео: «Kitten playing — Tokyo» (Wikimedia Commons, свободная лицензия). Полная версия мультфильма — на <b>Disney+</b>.</p>
+  </section>
+
+  <!-- ═══════════ ГАЛЕРЕЯ ═══════════ -->
+  <section class="section alt" id="gallery">
+    <h2 class="section-title reveal">🖼 Галерея «как в мультфильме»</h2>
+    <p class="section-sub reveal">Кликните на фото — откроется полноэкранный просмотр (lightbox)</p>
+
+    <div class="gal-grid">
+      <figure class="reveal"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Cat03.jpg?width=900" alt="Рыжий кот" loading="lazy"><figcaption>Рыжий кот — Commons</figcaption></figure>
+      <figure class="reveal"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/American_Pit_Bull_Terrier_-_Seated.jpg?width=900" alt="Сидящий pitbull" loading="lazy"><figcaption>Сидящий pitbull — Commons</figcaption></figure>
+      <figure class="reveal"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Young_cats.jpg?width=900" alt="Котята" loading="lazy"><figcaption>Котята — Commons</figcaption></figure>
+      <figure class="reveal wide"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/San_Francisco_nighttime_skyline_from_Bernal_Heights.jpg?width=1400" alt="Сан-Франциско с холма Берналь" loading="lazy"><figcaption>Ночной San Francisco с Bernal Heights</figcaption></figure>
+      <figure class="reveal"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/2016-03_Young_cat_hiding_01.jpg?width=900" alt="Котёнок в укрытии" loading="lazy"><figcaption>Как Kit — прячется и наблюдает</figcaption></figure>
+      <figure class="reveal"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Norwegian_Forest_Cat_Portrait.JPG?width=900" alt="Портрет кошки" loading="lazy"><figcaption>Портрет кошки — Commons</figcaption></figure>
+      <figure class="reveal"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Bernal_Heights_%2877630p%29.jpg?width=900" alt="Холм Bernal Heights" loading="lazy"><figcaption>Тот самый холм 🎡</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- ═══════════ ФАКТЫ (счётчики) ═══════════ -->
+  <section class="section" id="facts">
+    <h2 class="section-title reveal">📊 Цифры говорят сами</h2>
+    <div class="facts">
+      <div class="fact glass reveal"><div class="num" data-target="100" data-suffix="M+">0</div><p>просмотров на YouTube</p></div>
+      <div class="fact glass reveal"><div class="num" data-target="9" data-suffix=" мин">0</div><p>хронометраж мультфильма</p></div>
+      <div class="fact glass reveal"><div class="num" data-target="2020" data-suffix="">0</div><p>номинация на «Оскар» (92-я церемония)</p></div>
+      <div class="fact glass reveal"><div class="num" data-target="6" data-suffix=" мес">0</div><p>создан в рамках SparkShorts</p></div>
+    </div>
+  </section>
+
+  <!-- ═══════════ ОТЗЫВЫ (слайдер) ═══════════ -->
+  <section class="section alt" id="reviews">
+    <h2 class="section-title reveal">💬 Что говорит пресса</h2>
+    <div class="slider glass reveal">
+      <button class="arr" id="prev" aria-label="Назад">‹</button>
+      <div class="slides" id="slides">
+        <blockquote class="slide active">«Очаровательный, захватывающий и очень приятный — именно то, чего мы ждали от Pixar». <cite>Animation World Network</cite></blockquote>
+        <blockquote class="slide">«Этот короткий метр разобьёт вам сердце в типичном стиле Pixar, а потом склеит заново». <cite>IndieWire</cite></blockquote>
+        <blockquote class="slide">«Бессловесная жемчужина: чертовски мощные эмоции — за 9 минут». <cite>Syfy Wire</cite></blockquote>
+        <blockquote class="slide">«Красивая история о сострадании, дружбе и искуплении, которая меняет взгляд на pitbull». <cite>San Francisco Chronicle</cite></blockquote>
+      </div>
+      <button class="arr" id="next" aria-label="Вперёд">›</button>
+      <div class="dots" id="dots"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════ ПРИЗЫВ ═══════════ -->
+  <section class="section" id="adopt">
+    <div class="cta glass reveal">
+      <h2>🏠 Дружба случается там, где её не ждут</h2>
+      <p>Посыл мультфильма прост: не судите по внешности, не участвуйте в боях животных
+      — а лучше приезжайте в приют и заберите друга навсегда.</p>
+      <a href="https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%B8%D1%8E%D1%82_%D0%B4%D0%BB%D1%8F_%D0%B6%D0%B8%D0%B2%D0%BE%D1%82%D0%BD%D1%8B%D1%85"
+         target="_blank" rel="noopener" class="btn btn-primary" id="adoptBtn">💜 Помочь приюту</a>
+    </div>
+  </section>
+
+  <!-- ═══════════ ПОДВАЛ ═══════════ -->
+  <footer>
+    <div class="foot-grid">
+      <div><span class="logo">🐾 KIT<span>BULL</span></span>
+        <p>Фан-сайт короткометражки Pixar (2019).<br>Не является официальным сайтом Disney/Pixar.</p></div>
+      <div><h4>Источники</h4>
+        <a href="https://en.wikipedia.org/wiki/Kitbull" target="_blank" rel="noopener">Wikipedia: Kitbull</a>
+        <a href="https://commons.wikimedia.org/wiki/Category:Videos_of_kittens" target="_blank" rel="noopener">Wikimedia Commons: видео</a>
+        <a href="https://commons.wikimedia.org/wiki/Category:American_Pit_Bull_Terrier" target="_blank" rel="noopener">Commons: фото pitbull</a></div>
+      <div><h4>Наверх</h4><a href="#hero">⬆ В начало страницы</a></div>
+    </div>
+    <p class="copy">© <span id="year"></span> Fanpage Kitbull • сделано с 💜 и 🐾</p>
+  </footer>
+
+  <!-- Лайтбокс галереи -->
+  <div class="lightbox" id="lightbox"><span class="lb-close" id="lbClose">✕</span><img id="lbImg" src="" alt="Просмотр"></div>
+
+  <button class="to-top" id="toTop" aria-label="Наверх">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
